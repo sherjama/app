@@ -1,0 +1,204 @@
+{
+  "design_system": {
+    "identity": {
+      "brand_name": "Utsav Hotel Rooftop Lounge",
+      "tone": "Celebratory, Royal, Intimate, Warm",
+      "visual_mood": "Royal Night Out - Deep Blues, Shimmering Gold, Warm Ambient Lighting",
+      "persona": "The Host of a Royal Banquet - welcoming, sophisticated, and attentive to detail."
+    },
+    "typography": {
+      "headings": {
+        "family": "Playfair Display",
+        "weights": ["400", "700"],
+        "usage": "All section titles, hero headings, and card titles. Use italic variant for emphasis.",
+        "letter_spacing": "tracking-tight"
+      },
+      "body": {
+        "family": "Poppins",
+        "weights": ["300", "400", "500"],
+        "usage": "Paragraphs, navigation, buttons, and form labels.",
+        "letter_spacing": "tracking-wide"
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl",
+        "h2": "text-4xl md:text-6xl",
+        "h3": "text-2xl md:text-4xl",
+        "body": "text-base md:text-lg",
+        "caption": "text-sm uppercase tracking-widest"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "gold": "#C6A75E",
+          "gold_hover": "#D4B875",
+          "royal_blue": "#1E2A38",
+          "royal_blue_dark": "#151E29"
+        },
+        "neutral": {
+          "warm_white": "#F8F6F2",
+          "rich_black": "#0A0A0A",
+          "charcoal": "#121212",
+          "soft_gray": "#A0A0A0"
+        },
+        "status": {
+          "success": "#10B981",
+          "error": "#EF4444",
+          "warning": "#F59E0B"
+        }
+      },
+      "usage": {
+        "background": "bg-[#0A0A0A] (Rich Black) or bg-[#1E2A38] (Royal Blue) for sections",
+        "text_primary": "text-[#F8F6F2] (Warm White)",
+        "text_secondary": "text-[#A0A0A0] (Soft Gray)",
+        "accent": "text-[#C6A75E] (Gold)",
+        "border": "border-[#C6A75E]/30 (Subtle Gold)",
+        "gradients": "bg-gradient-to-b from-[#1E2A38] to-[#0A0A0A]"
+      }
+    },
+    "layout": {
+      "spacing_scale": {
+        "section_padding": "py-20 md:py-32",
+        "container_padding": "px-6 md:px-12",
+        "element_gap": "gap-8 md:gap-12"
+      },
+      "grids": {
+        "gallery": "The 'Tetris' Grid: grid-cols-1 md:grid-cols-12 gap-4. Mix col-span-4, col-span-6, and col-span-8 for asymmetry.",
+        "features": "The 'Bento' Grid: grid-cols-1 md:grid-cols-3 gap-6. Use row-span-2 for primary features."
+      },
+      "containers": {
+        "max_width": "max-w-7xl mx-auto"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-[#C6A75E] text-[#0A0A0A] hover:bg-[#D4B875] rounded-none px-8 py-3 uppercase tracking-widest font-medium transition-all duration-300",
+        "secondary": "border border-[#C6A75E] text-[#C6A75E] hover:bg-[#C6A75E] hover:text-[#0A0A0A] rounded-none px-8 py-3 uppercase tracking-widest transition-all duration-300",
+        "ghost": "text-[#F8F6F2] hover:text-[#C6A75E] transition-colors"
+      },
+      "cards": {
+        "style": "bg-[#1E2A38]/50 backdrop-blur-sm border border-[#C6A75E]/20 p-8 hover:border-[#C6A75E]/50 transition-all duration-300 group",
+        "content_alignment": "text-left",
+        "image_handling": "grayscale group-hover:grayscale-0 transition-all duration-500 ease-out"
+      },
+      "forms": {
+        "input": "bg-transparent border-b border-[#F8F6F2]/20 focus:border-[#C6A75E] text-[#F8F6F2] placeholder:text-[#F8F6F2]/30 rounded-none px-0 py-4 outline-none transition-all",
+        "label": "text-[#C6A75E] text-xs uppercase tracking-widest mb-2 block"
+      },
+      "navigation": {
+        "style": "Fixed, glassmorphism bg-[#0A0A0A]/80 backdrop-blur-md border-b border-[#F8F6F2]/10 z-50",
+        "links": "text-sm uppercase tracking-widest hover:text-[#C6A75E] transition-colors"
+      }
+    },
+    "visual_enhancers": {
+      "textures": "Use subtle noise overlays (opacity 0.05) to add film grain texture to solid backgrounds.",
+      "shadows": "shadow-[0_0_30px_rgba(198,167,94,0.1)] for glowing gold effects.",
+      "borders": "1px solid borders with low opacity (#C6A75E/20) for a refined, technical luxury feel."
+    },
+    "motion": {
+      "library": "framer-motion",
+      "settings": {
+        "fade_up": "initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: 'easeOut' }}",
+        "stagger": "staggerChildren: 0.1",
+        "parallax": "Use scroll-linked positioning for hero images.",
+        "smooth_scroll": "Implement 'lenis' for buttery smooth scrolling."
+      }
+    }
+  },
+  "assets": {
+    "images": {
+      "hero": {
+        "url": "https://images.unsplash.com/photo-1747095525296-13ebc4904d83",
+        "alt": "Rooftop lounge at night with city skyline",
+        "description": "Primary Hero Image. Dark, moody, city lights."
+      },
+      "rooms": [
+        {
+          "url": "https://images.pexels.com/photos/18285947/pexels-photo-18285947.jpeg",
+          "alt": "Luxury Gold Bedroom",
+          "category": "suite"
+        },
+        {
+          "url": "https://images.pexels.com/photos/6466484/pexels-photo-6466484.jpeg",
+          "alt": "Elegant Room Service",
+          "category": "standard"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1736601832267-e78c0db23b3f",
+          "alt": "Modern Hotel Bed",
+          "category": "deluxe"
+        }
+      ],
+      "dining": [
+        {
+          "url": "https://images.pexels.com/photos/35420084/pexels-photo-35420084.jpeg",
+          "alt": "Fine Dining Plating",
+          "category": "food"
+        },
+        {
+          "url": "https://images.pexels.com/photos/8916535/pexels-photo-8916535.jpeg",
+          "alt": "Cocktail Close-up",
+          "category": "drink"
+        },
+        {
+          "url": "https://images.pexels.com/photos/29626023/pexels-photo-29626023.jpeg",
+          "alt": "Gourmet Dish",
+          "category": "food"
+        }
+      ],
+      "events": [
+        {
+          "url": "https://images.pexels.com/photos/15621210/pexels-photo-15621210.jpeg",
+          "alt": "Banquet Hall",
+          "category": "wedding"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1712314947761-a8d718bd8c32",
+          "alt": "Event Space",
+          "category": "corporate"
+        }
+      ],
+      "lounge_vibes": [
+        {
+          "url": "https://images.pexels.com/photos/9418649/pexels-photo-9418649.jpeg",
+          "alt": "Saxophone Player",
+          "category": "music"
+        },
+        {
+          "url": "https://images.pexels.com/photos/30141351/pexels-photo-30141351.jpeg",
+          "alt": "Elegant Woman at Bar",
+          "category": "lifestyle"
+        }
+      ]
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px. Use gold color (#C6A75E)."
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. THEME ENFORCEMENT: The site is DARK MODE ONLY. Do not create a light mode toggle. The brand is 'Night Luxury'.",
+    "2. FONT SETUP: Import Playfair Display and Poppins from Google Fonts immediately in index.css.",
+    "3. NAVIGATION: Create a sticky glassmorphism header. It should have a transparent background initially and become dark/blur on scroll.",
+    "4. HERO SECTIONS: All pages must start with a 80vh-100vh hero section featuring a high-quality background image with a dark overlay (bg-black/50) to ensure text readability.",
+    "5. GOLD ACCENTS: Use the Gold color (#C6A75E) sparingly for buttons, borders, and key headings. Do not overuse it; let the black breathe.",
+    "6. SHADCN COMPONENTS: Use shadcn components (Forms, Dialogs, Selects) for the 'Booking Engine' and 'Admin Panel'. Customize them to match the dark/gold theme (override radius to 0 for sharp edges, change focus rings to gold).",
+    "7. ADMIN PANEL: The Admin Panel should feel like a 'Command Center'. High density data, but stylish. Use the 'Bento' grid layout for the dashboard stats.",
+    "8. MAPS: Use an iframe for Google Maps in the Contact section. Style the iframe with grayscale filter if possible: style='filter: grayscale(100%) invert(92%) contrast(83%);'",
+    "9. PAYMENT: Razorpay integration is required. For the UI, create a 'Payment Summary' card that looks like a high-end bill/receipt.",
+    "10. FOOTER: Make it massive (py-20). 4 columns. Include a newsletter signup form with a minimalist underline input.",
+    "11. WHATSAPP: Add a fixed floating action button (FAB) for WhatsApp in the bottom right corner. Use the official WhatsApp brand green color for this one element only, or a gold variant to match the theme."
+  ],
+  "universal_guidelines": {
+    "do_not_use": [
+      "Gradients that fade from color to transparent without a stop.",
+      "Default blue hyperlinks.",
+      "Rounded buttons (Use sharp edges or very small radius like 2px).",
+      "Shadows that are black (Use colored shadows based on the element)."
+    ],
+    "accessibility": {
+      "contrast": "Ensure gold text is readable on dark backgrounds. Adjust lightness if needed.",
+      "focus_states": "Visible focus rings in Gold (#C6A75E)."
+    }
+  }
+}
